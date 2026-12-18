@@ -1,0 +1,83 @@
+NON-COMMERCIAL RESEARCH USE LICENSE
+
+Copyright (c) 2026 Fundación Centro de Tecnologías de Interacción Visual y Comunicaciones Vicomtech. All rights reserved.
+
+This software, its source code, its documentation and any associated materials authored by the Licensor (the "Software") are the property of the copyright holder named above (the "Licensor"). The Software is made available under the terms of this license. The data supporting the code are published in the corresponding repository and are governed by the license stated there, not by this license. By using, copying or modifying the Software, the person or entity exercising the rights granted herein (the "Licensee") agrees to these terms. If you do not agree, you may not use the Software. 
+
+
+1. DEFINITIONS
+ 
+"Research Use" means use of the Software solely for research purposes and for non-profit academic or scientific activities, carried out by the Licensee without any direct or indirect commercial advantage or monetary compensation.
+ 
+"Commercial Use" means any use directed toward commercial advantage or monetary compensation, direct or indirect, as further described in Section 3.
+ 
+"Derivative Work" means any modification, adaptation, translation or other work based on or derived from the Software.
+
+"Third-Party Components" has the meaning given in Section 7.
+
+
+2. GRANT OF LICENSE
+
+The Licensor grants the Licensee a personal, non-exclusive, non-transferable, non-sublicensable and revocable license to use, copy and modify the Software for Research Use. This license does not include the right to distribute the Software (except as described in Section 4), to sublicense it, or to commercially exploit the Software or its Derivative Works. It does not entitle the Licensee to future versions or to support. Researchers remain free to publish the scientific results of their work, citing the Software as described in Section 5.
+
+3. PROHIBITED USES
+
+Unless the Licensor gives prior written permission, the following are not covered by this license:
+ 
+a) Commercial Use of the Software or of any Derivative Work, such as selling, licensing or offering them as a service, or incorporating them into products or services placed on the market.
+b) Sublicensing the Software or any Derivative Work, or granting third parties rights in them.
+c) Assigning or transferring this license or the rights it grants.
+d) Removing or altering the copyright, license, attribution or third-party notices contained in the Software.
+e) Using the name, trademarks or logo of the Licensor to promote products or services derived from the Software.
+
+4. REDISTRIBUTION
+
+The Licensee may share copies of the Software, modified or not, with other researchers solely for Research Use, provided that the Licensee includes a complete copy of this license and all copyright notices. Each recipient receives a license directly from the Licensor on these same terms, and not from the Licensee (no sublicensing takes place).
+
+5. DERIVATIVE WORKS AND PUBLICATIONS
+
+Derivative Works remain subject to this license with respect to the original Software, and the Licensee acquires no ownership rights in the original Software. Derivative Works that are shared must be shared under the conditions of Section 4. If the Software is used in published research, the Licensee is kindly asked to cite the Licensor appropriately and, in addition, the following publication: J. L. Bruse, J. P. Giraldo Pérez, J. Odriozola González, "Where does a small LLM fit in CO2-based ventilation control? A benchmark against established controllers", submitted to Energy and Buildings (Elsevier), 2026.
+
+6. OWNERSHIP
+
+The Software is licensed, not sold. The Licensor retains all intellectual and industrial property rights in the Software. This license grants no rights other than those expressly stated; all other rights are reserved.
+
+7. THIRD-PARTY RIGHTS
+ 
+a) The Software is based on, uses or depends on software, libraries, models, datasets and other materials created by third parties ("Third-Party Components").
+b) This license covers only the code and materials authored by the Licensor. Third-Party Components are not licensed under this license: they remain subject to their own licenses and notices, which are listed in the document "THIRD-PARTY SOFTWARE NOTICES AND LICENSES" distributed with the Software.
+c) The Licensee must comply with those licenses and must keep that document and all third-party notices when copying or sharing the Software.
+
+8. LIMITED WARRANTIES
+
+The Licensor warrants only that:
+ 
+a) with respect to the code and materials it authored, it holds the rights necessary to grant this license, or is authorized to grant it; and
+b) to the best of its knowledge, as of the date on which the Software is made available to the Licensee, the Software contains no malicious code deliberately introduced by the Licensor.
+ 
+The Licensor gives no warranty regarding Third-Party Components. Apart from these warranties, the Software is provided "AS IS", as set out in the next section.
+
+
+9. DISCLAIMER OF WARRANTIES ("AS IS")
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AND EXCEPT AS PROVIDED IN SECTION 8, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, ERROR-FREE OR UNINTERRUPTED OPERATION, AND NON-INFRINGEMENT OF THIRD-PARTY RIGHTS. THE LICENSEE ASSUMES ALL RISK AS TO THE QUALITY AND PERFORMANCE OF THE SOFTWARE. THE LICENSOR IS UNDER NO OBLIGATION TO PROVIDE MAINTENANCE, SUPPORT, UPDATES OR FIXES.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND ITS AUTHORS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES (INCLUDING LOSS OF DATA, PROFITS OR REVENUE) ARISING OUT OF THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW (FOR EXAMPLE, LIABILITY FOR WILLFUL MISCONDUCT OR GROSS NEGLIGENCE).
+
+11. TERM AND TERMINATION
+
+This license remains in effect as long as the Licensee complies with its terms. Any breach, in particular of Sections 1 to 3, terminates it automatically and without notice. The Licensor may also revoke it at any time by written notice. Upon termination, the Licensee must cease all use of the Software and destroy all copies. Sections 5, 6, 7, 8, 9, 10 and 12 survive termination.
+
+12. GOVERNING LAW AND JURISDICTION
+
+This license is governed by the laws of Spain. For any dispute, the parties submit to the courts of Donostia / San Sebastián, waiving any other venue that might apply to them, unless mandatory law provides otherwise.
+
+13. COMMERCIAL LICENSING 
+
+If you are interested in Commercial Use, please get in touch: we are happy to discuss a separate written agreement. Contact: tech.transfer@vicomtech.org.  
+
+14. GENERAL
+
+If any provision of this license is held invalid or unenforceable, the rest remains in effect. Not enforcing a provision at some point does not waive it. Without prejudice to the licenses applicable to Third-Party Components, this license is the entire agreement between the parties regarding the Software and replaces any prior agreement on this subject.

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]  # SPDX licence expressions (PEP 639)
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simventurebench"
+version = "1.0.0"
+description = "CO2-ventilation control benchmark on a modified ArchABM office simulation: classical, RL and LLM controllers under one protocol"
+readme = "README.md"
+license = "LicenseRef-Vicomtech-NonCommercial-Research AND MIT AND CC-BY-NC-4.0"  # MIT: the vendored ArchABM simulator; CC-BY-NC-4.0: the baselines' data
+license-files = ["LICENSE.txt", "THIRD-PARTY-SOFTWARE-NOTICES-AND-LICENSES.txt", "NOTICE", "src/simventurebench/sim/archabm/LICENSE"]
+requires-python = ">=3.10"
+# Version ranges, so the package installs beside a researcher's own tools. Newer versions
+# reproduce the deterministic runs byte for byte, and the tables to late digits (tested on
+# Python 3.12-3.14 in Dec 2026). The versions the paper's runs were made with are pinned in
+# requirements-lock.txt, which stays the way to reproduce the deposit byte for byte.
+dependencies = [
+    # the simulator, the protocol, the classical baselines, the KPIs and svb.compare
+    "simpy>=4.1.2",  # 4.0 imports pkg_resources, gone in setuptools 82; the lock keeps 4.0.2 with setuptools 79
+    "numpy>=1.26.2",
+    "pandas>=2.1.3",
+    "jsonschema>=4.19.0",
+    "tqdm>=4.66",
+    "scipy>=1.15.3",
+]
+
+[project.optional-dependencies]
+# MPC-Forecast
+mpc = ["do-mpc>=5.1.1", "casadi>=3.7.2"]
+# RL-PPO, PolicyController with stable-baselines3 policies, TrainingEnv
+rl = ["torch>=2.0.1", "stable-baselines3>=2.1.0", "gymnasium>=0.29.1"]
+# the LLM arms: local (LM Studio) and hosted providers
+llm = ["agno>=2.5.6", "openai>=2.24.0", "anthropic>=0.93", "httpx>=0.28", "pydantic>=2.12", "python-dotenv>=1.0"]
+# the figures and the statistics of the paper's tables
+paper = ["matplotlib>=3.8", "seaborn>=0.13", "statsmodels>=0.14"]
+# everything: needed to reproduce the paper (reproduce, rerun)
+all = ["simventurebench[mpc,rl,llm,paper]"]
+
+[project.scripts]
+simventurebench = "simventurebench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+simventurebench = ["expected_outputs.sha256", "deposit_archives.sha256", "runs_manifest.csv", "sim/archabm/*.json",
+                   "data/*.csv", "data/rl_policies/*.zip"]

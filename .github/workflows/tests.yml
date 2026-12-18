@@ -1,0 +1,76 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  # The record: the locked versions, every install group, Python 3.11.
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+
+      - name: Install the locked environment
+        # The CPU build of the locked torch first: PyPI's Linux wheel pulls ~2 GB of CUDA.
+        run: |
+          python -m pip install "torch==$(sed -n 's/^torch==//p' requirements-lock.txt)" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements-lock.txt
+          python -m pip install --no-deps -e .
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+
+      - name: Two-day smoke run of three arms
+        env:
+          SVB_HOME: ${{ runner.temp }}/smoke
+        run: |
+          mkdir -p "$SVB_HOME" && cd "$SVB_HOME"
+          for arm in pid_derived linear_dcv occupancy_aware; do
+            simventurebench run "$arm" --days 2 --no-tracker
+          done
+
+      - name: Quick run of the RL example (needs the rl group)
+        run: python examples/rl_policy.py --steps 2000 --days 2
+
+      - name: Same bytes as on macOS, where the deposit was made? (informational)
+        continue-on-error: true
+        working-directory: ${{ runner.temp }}/smoke
+        run: sha256sum -c "$GITHUB_WORKSPACE/tests/smoke_2d.sha256"
+
+  # The library as a researcher installs it: the core package on the newest Python tested,
+  # without the mpc, rl, llm and paper groups; their tests skip.
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install the core package
+        run: python -m pip install .
+
+      - name: Unit tests, the two day loops' equivalence among them
+        run: python -m unittest discover -s tests
+
+      - name: Two-day runs of the core examples
+        run: |
+          python examples/evaluate_controller.py --days 2
+          python examples/tune_pid.py --days 2
+          python examples/overnight_learner.py --days 2
+          python examples/llm_controller.py --days 2
+
+      - name: The same controller through the command line
+        run: simventurebench evaluate examples/evaluate_controller.py:OnOff --days 2

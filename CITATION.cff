@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use SimVentureBench, please cite the paper below."
+title: "SimVentureBench: a paired benchmark of CO2-based ventilation controllers"
+type: software
+version: 1.0.0
+date-released: "2026-12-18"
+repository-code: "https://github.com/Vicomtech/SimVentureBench"
+license-url: "https://github.com/Vicomtech/SimVentureBench/blob/main/LICENSE.txt"
+keywords:
+  - demand-controlled ventilation
+  - large language models
+  - building control
+  - PID control
+  - model predictive control
+  - reinforcement learning
+  - benchmark
+authors:
+  - family-names: Bruse
+    given-names: Jan L.
+    affiliation: "Fundación Vicomtech, Basque Research and Technology Alliance (BRTA)"
+  - family-names: Giraldo Pérez
+    given-names: Juan Pablo
+    affiliation: "Design Engineering Research Group (GRID), Universidad EAFIT"
+  - family-names: Odriozola González
+    given-names: Juan
+    affiliation: "Fundación Vicomtech, Basque Research and Technology Alliance (BRTA)"
+preferred-citation:
+  type: article
+  title: "Where does a small LLM fit in CO2-based ventilation control? A benchmark against established controllers"
+  authors:
+    - family-names: Bruse
+      given-names: Jan L.
+    - family-names: Giraldo Pérez
+      given-names: Juan Pablo
+    - family-names: Odriozola González
+      given-names: Juan
+  journal: "Energy and Buildings"
+  year: 2026
+  notes: "Submitted."

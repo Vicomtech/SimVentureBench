@@ -1,0 +1,14 @@
+SimVentureBench
+Copyright (c) 2026 Fundación Centro de Tecnologías de Interacción Visual y Comunicaciones
+Vicomtech. Distributed under the Non-Commercial Research Use License in LICENSE.txt.
+Third-party components: THIRD-PARTY-SOFTWARE-NOTICES-AND-LICENSES.txt.
+
+src/simventurebench/sim/archabm/ is a modified copy of ArchABM
+(https://github.com/Vicomtech/ArchABM), Copyright (c) 2021 Vicomtech - Data
+Intelligence for Energy & Industrial Processes, distributed under the MIT License
+(src/simventurebench/sim/archabm/LICENSE). docs/simulator.md describes the changes.
+
+src/simventurebench/data/ holds data from the SimVentureBench data deposit, distributed
+under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0,
+https://creativecommons.org/licenses/by-nc/4.0/): the median occupancy profiles that
+MPC-Forecast forecasts with, PID-PerRoom's gains and the ten RL-PPO policies.

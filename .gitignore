@@ -1,0 +1,21 @@
+# Data and generated artefacts: fetched from the data deposit or produced locally
+/results/
+/outputs/
+/validation_data/
+/runs/
+
+# Release work area (golden master, carving tools, snapshot); never published
+/.release/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+.venv/
+
+# Secrets (API keys for the hosted models; see .env.example)
+.env
+
+# OS
+.DS_Store
